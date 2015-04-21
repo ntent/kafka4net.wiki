@@ -1,6 +1,6 @@
 # Features
 # Quick start examples
 # What's new in 2.0
-# Design
+# [[Design]]
 # Troubleshooting
 # Advanced examples
