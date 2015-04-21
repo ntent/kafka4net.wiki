@@ -3,3 +3,4 @@
 # [[What's new in 2.0]]
 # [[Design]]
 # [[Troubleshooting]]
+# [[How to submit bug request]]
