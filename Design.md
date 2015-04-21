@@ -44,3 +44,4 @@ TBD, I plan on using Dataflow blocks instead of Rx for data fetching in v-2.0
 ## Shutdown
 
 # Integration testing
+Important part of kafka4net development process is integration testing driven development (is there acronym for it yet?). It is implemented with [Vagrant script](https://github.com/ntent-ad/kafka4net/blob/master/vagrant/Vagrantfile) which configure one Zookeeper VM and cluster of 3 kafka VMs. There are no unit-tests in kafka4net project, all are integration tests which work against real kafka servers. There are a lot of tests which simulate broker failure and recovery.
