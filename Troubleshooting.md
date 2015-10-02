@@ -9,11 +9,11 @@ or
 and kafka4net will start logging into host application configured logger.
 
 ## Tracing
-This is the most powerful way of troubleshooting kafka4net problems. Kafka4net supports ETW tracing. If you do not have preferred tracing viewer, I would recommend PerfView. It does not have pretty UI but does its job very well and saved me countless hours of debugging.
+This is the most powerful way of troubleshooting kafka4net. Kafka4net supports ETW tracing. If you do not have preferred tracing viewer, I would recommend PerfView. It does not have pretty UI but does its job very well and saved me countless hours of debugging.
 
 1. 
 Register kafka4net ETW event manifest.
-ETW is super optimized (it is used for drivers development) and that's why it does not have any metadata embedded into it. Not even fields markers. Instead format of the trace data is stored out of band. Find file in kafka4net nuget package, for example packages\kafka4net.0.1.5627.17670\etw-manifest\kafka4net.kafka4net.etwManifest.man.
+ETW is super optimized (it is used for drivers development) and that's why it does not embed any metadata into trace files. Not even fields markers. Instead format of the trace data is stored out of band. Find trace manifest file in kafka4net nuget package, packages\kafka4net.0.1.5627.17670\etw-manifest\kafka4net.kafka4net.etwManifest.man.
 With Administrator privileges, execute `wevtutil im provider.man kafka4net.kafka4net.etwManifest.man`
 Without this registration, data you capture in PerfView will be just binary blobs.
 
