@@ -36,5 +36,15 @@ Select name of the process in Process Filter. On this screenshot it is Resharper
 In Filter select "kafka", and select type of events you are interested in and hit "Enter". You can multi-select. Now try to make sense out of your trace.
 ![Events image](https://github.com/ntent-ad/kafka4net/blob/master/doc/img/perfView-events.png)
 
+#### Event types
+* Fetcher: data fetching command
+* Connection: connection management: close, open, error, etc.
+* Correlation: low-level read/write activity on connection.
+* Recovery Monitor: partition recovery activity.
+* Protocol: kafka commands, protocol level. Requests sent and responses received.
+* Producer: producer errors.
+* Consumer: consumer data flow control.
+* Metadata discovered brokers and partitions, partition state change.
+
 ## Counters
 TODO: think how to expose important events, such as buffers fill ratio and expose them via Metric.Net
